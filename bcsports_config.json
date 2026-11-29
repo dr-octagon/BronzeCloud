@@ -1,5 +1,5 @@
 {
-  "updated_at": 1795957223,
+  "updated_at": 1795986397,
   "sources": {
     "source_a": {
       "origin": "https://monotv547.com",
@@ -65,11 +65,11 @@
           "id": 45,
           "raw_name": "MOR SPOR vp 1.",
           "title": "beIN Sports 1",
-          "url": "https://andro.evrenesoglu245.click/checklist/batutest.m3u8",
+          "url": "https://andro.evrenesoglu243.click/checklist/batutest.m3u8",
           "url_backup": "https://zeus728177.cfd/b1/index.txt",
           "headers": {
-            "Referer": "https://mahsunsports58.xyz/",
-            "Origin": "https://mahsunsports58.xyz",
+            "Referer": "https://mahsunsports63.xyz/",
+            "Origin": "https://mahsunsports63.xyz",
             "Accept": "*/*",
             "Accept-Language": "tr,en-US;q=0.9,en;q=0.8,ru;q=0.7,de;q=0.6"
           }
@@ -366,6 +366,14 @@
             "Accept": "text/html,application/xhtml+xml,application/vnd.apple.mpegurl,application/x-mpegURL,video/*,audio/*,*/*;q=0.8",
             "User-Agent": "Player (Linux; Android 17)"
           }
+        },
+        {
+          "id": 133,
+          "raw_name": "test",
+          "title": "test",
+          "url": "http://92.5.166.217:3000/s/_ZJ_vGkuYQ5RwWbaH4w7YOUkQkWfIzpt/manifest.m3u8",
+          "url_backup": "",
+          "headers": {}
         }
       ]
     },
