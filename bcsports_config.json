@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796983205,
+  "updated_at": 1797052967,
   "sources": {
     "source_a": {
       "origin": "https://monotv547.com",
@@ -326,7 +326,7 @@
           "raw_name": "FightBox 1+2",
           "title": "FightBox",
           "url": "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8",
-          "url_backup": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/8e04f3b0-f582-4f59-a82d-b330073239dd/0.m3u8",
+          "url_backup": "http://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/70e45fc8-1f6c-4492-ac26-9868f70f4e02/manifest.m3u8",
           "headers": {
             "Referer": "https://ilovetoplay.xyz/",
             "Origin": "https://ilovetoplay.xyz"
@@ -352,7 +352,7 @@
           "id": 70,
           "raw_name": "DAZN RING 1+2",
           "title": "DAZN Ring",
-          "url": "https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8",
+          "url": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/8e04f3b0-f582-4f59-a82d-b330073239dd/0.m3u8",
           "url_backup": "https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8",
           "headers": {}
         },
