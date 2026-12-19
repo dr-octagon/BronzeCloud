@@ -1191,9 +1191,9 @@
         "apiVersion": 1
     },
     {
-        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/TLCtr_v21.cs3",
+        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/TLCtr_v22.cs3",
         "status": 1,
-        "version": 21,
+        "version": 22,
         "name": "TLCtr",
         "internalName": "TLCtr",
         "authors": [
@@ -1201,11 +1201,11 @@
             "Dr.Octagon"
         ],
         "description": "TLC tr",
-        "fileSize": 22221,
+        "fileSize": 23062,
         "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
         "language": "tr",
         "tvTypes": [
-            "Movie"
+            "TvSeries"
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=%size%",
         "apiVersion": 1
