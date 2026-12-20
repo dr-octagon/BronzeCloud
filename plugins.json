@@ -453,9 +453,9 @@
         "apiVersion": 1
     },
     {
-        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/DiziPalOriginal_v114.cs3",
+        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/DiziPalOriginal_v115.cs3",
         "status": 1,
-        "version": 114,
+        "version": 115,
         "name": "DiziPalOriginal",
         "internalName": "DiziPalOriginal",
         "authors": [
@@ -464,14 +464,14 @@
             "Dr.Octagon"
         ],
         "description": "en yeni dizileri g\u00fcvenli ve h\u0131zl\u0131 \u015fekilde sunar.",
-        "fileSize": 112682,
+        "fileSize": 118633,
         "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
         "language": "tr",
         "tvTypes": [
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://chessplyimages.cfd/uploads/site/favicon-32x32.png",
+        "iconUrl": "https://dizipal2168.com/uploads/site/favicon-192x192.png",
         "apiVersion": 1
     },
     {
