@@ -323,9 +323,9 @@
         "apiVersion": 1
     },
     {
-        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Dizidad_v1.cs3",
+        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/Dizidad_v2.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "Dizidad",
         "internalName": "Dizidad",
         "authors": [
@@ -333,7 +333,7 @@
             "wGodfather"
         ],
         "description": "Dizidad (dizidad.com) - Yabanc\u0131 dizi, yerli dizi, film ve anime izleme platformu.",
-        "fileSize": 36221,
+        "fileSize": 59710,
         "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
         "language": "tr",
         "tvTypes": [
