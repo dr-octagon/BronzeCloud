@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798126164,
+  "updated_at": 1798140122,
   "sources": {
     "source_a": {
       "origin": "https://monotv547.com",
@@ -371,11 +371,13 @@
           "id": 133,
           "raw_name": "test",
           "title": "test",
-          "url": "https://teletv15.top/load/yayinlink.php?id=trabzonspor-kocaelispor-4k",
+          "url": "http://131.123.43.89/live/resolve?region=TR&language=tr&url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3016529666",
           "url_backup": "",
           "headers": {
-            "Referer": "https://netsportv272.top/",
-            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/31.0 Chrome/148.0.0.0 Mobile Safari/537.36"
+            "Referer": "http://131.123.43.89/",
+            "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/31.0 Chrome/148.0.0.0 Mobile Safari/537.36",
+            "Accept": "*/*",
+            "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7"
           }
         }
       ]
