@@ -1,6 +1,6 @@
 {
   "_version": 1,
-  "_updated": "2026-12-23T18:47:17Z",
+  "_updated": "2026-12-24T15:29:37Z",
   "base_url": "https://cinejoy.pk",
   "mirrors": [
     "https://cinejoy.to",
@@ -17,10 +17,10 @@
     "https://api.shegu.xyz"
   ],
   "enc_dec_api": "https://enc-dec.app/api",
-  "Dizibal": "https://dizibal.org",
-  "Dizibol": "https://dizibol.org",
+  "Dizibal": "https://dizibal.icu",
+  "Dizibol": "https://dizibol.live",
   "DiziPal": "https://dizipal1610.com",
-  "DiziPalOriginal": "https://dizipal2168.com",
+  "DiziPalOriginal": "https://dizipal2169.com",
   "DiziMom": "https://www.dizidad.com",
   "DiziBox": "https://www.dizibox.live",
   "Dizilla": "https://dizilla.so",
@@ -35,7 +35,7 @@
   "FilmMakinesi": "https://filmmakinesi.co",
   "FilmModu": "https://filmmodu.cc",
   "FullHDFilm": "https://hdfilm.us",
-  "FullHDFilmizlesene": "https://www.fullhdfilmizlesene.pw",
+  "FullHDFilmizlesene": "https://www.fullhdfilmizlesene.now",
   "HDFilmCehennemi": "https://www.hdfilmcehennemi.is",
   "HDFilmcehennemiLand": "https://www.hdfilmcehennemi.land",
   "JetFilmizle": "https://jetfilmizle.uk",
