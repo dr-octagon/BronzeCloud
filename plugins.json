@@ -101,9 +101,9 @@
         "apiVersion": 1
     },
     {
-        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v118.cs3",
+        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v119.cs3",
         "status": 1,
-        "version": 118,
+        "version": 119,
         "name": "BOAT",
         "internalName": "BOAT",
         "authors": [
@@ -146,9 +146,9 @@
         "apiVersion": 1
     },
     {
-        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v616.cs3",
+        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v617.cs3",
         "status": 1,
-        "version": 616,
+        "version": 617,
         "name": "CineStream",
         "internalName": "CineStream",
         "authors": [
@@ -158,7 +158,7 @@
             "megix"
         ],
         "description": "Film, Dizi, Asya Dizileri ve Torrentler i\u00e7in hepsi bir arada \u00e7\u00f6z\u00fcm",
-        "fileSize": 787762,
+        "fileSize": 787763,
         "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
         "language": "tr",
         "tvTypes": [
