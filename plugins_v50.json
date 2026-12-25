@@ -101,9 +101,9 @@
         "apiVersion": 1
     },
     {
-        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v120.cs3",
+        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v121.cs3",
         "status": 1,
-        "version": 120,
+        "version": 121,
         "name": "BOAT",
         "internalName": "BOAT",
         "authors": [
@@ -146,9 +146,9 @@
         "apiVersion": 1
     },
     {
-        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v618.cs3",
+        "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/CineStream_v619.cs3",
         "status": 1,
-        "version": 618,
+        "version": 619,
         "name": "CineStream",
         "internalName": "CineStream",
         "authors": [
