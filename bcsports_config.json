@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798212670,
+  "updated_at": 1798225797,
   "sources": {
     "source_a": {
       "origin": "https://monotv547.com",
@@ -371,13 +371,26 @@
           "id": 133,
           "raw_name": "test",
           "title": "test",
-          "url": "http://131.123.43.89/live/resolve?region=TR&language=tr&url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3016529666",
+          "url": "https://titocanli2.com/api/crypto.json?id=496868&parentId=0&type=1",
           "url_backup": "",
           "headers": {
-            "Referer": "http://131.123.43.89/",
+            "Referer": "https://titocanli2.com/",
             "User-Agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/31.0 Chrome/148.0.0.0 Mobile Safari/537.36",
             "Accept": "*/*",
             "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7"
+          }
+        },
+        {
+          "id": 135,
+          "raw_name": "vavo",
+          "title": "vavo",
+          "url": "http://www.oha.to/oha-tv-resolver/resolve.watched",
+          "url_backup": "",
+          "headers": {
+            "User-Agent": "Rokkr/1.7.2 (android)",
+            "Content-Type": "application/json",
+            "watched-sig": "eyJkYXRhIjoie1widGltZVwiOjE3OTgyMjExMjIyMDYsXCJ2YWxpZFVudGlsXCI6MTc5ODIyMjMyMjIwNixcInVzZXJcIjpcIlhJWHlQblRiVTZ5R3J2VHdVd0ZTcWxlY0xIUVY3YjN5a2pWOEFkUTd4a2c9XCIsXCJzdGF0dXNcIjpcImd1ZXN0XCIsXCJ2ZXJpZmllZFwiOmZhbHNlLFwiaXBzXCI6W1wiODguMjQyLjY2LjI0NlwiXSxcImVycm9yXCI6bnVsbCxcImFwcFwiOntcIm5hbWVcIjpcInJva2tyXCIsXCJ2ZXJzaW9uXCI6XCIxLjguM1wiLFwicGxhdGZvcm1cIjpcImFuZHJvaWRcIixcIm9rXCI6dHJ1ZX19Iiwic2lnbmF0dXJlIjoicjUvTyswTDdDMzdHY3F1dm5uOSt2RjJmM1E1aW91YXN3Q0Uwei9jNmJLNGMwbE04NHhMR09tSEprdStJQkRUWEdjako3aVVVNTZVdnk4SXRVTzlaOVU3eWhJZlZtWk1RM1d2SzJZejBBY0hjQUZabng3dSthKzQ1STZYdlBYbERodHhmN3BPSW83ZEZXclBGTTB0aFhxMENaeE1mdCtyWjErQW50UmNFdmJvPSJ9",
+            "Content-Length": "96"
           }
         }
       ]
